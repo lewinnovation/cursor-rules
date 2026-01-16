@@ -1,0 +1,8 @@
+---
+alwaysApply: true
+---
+
+# PNPM package manager
+
+Always use the PNPM package manager. Use `pnpm` commands and
+avoid `npm` or `yarn` for installs, scripts, and dependency management.
