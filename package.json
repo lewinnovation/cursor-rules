@@ -1,14 +1,19 @@
 {
   "name": "@lewinnovation/cursor-rules",
   "version": "1.0.0",
-  "description": "",
+  "description": "Cursor rules for @lewinnovation",
+  "type": "module",
   "main": "index.js",
   "scripts": {
     "test": "echo \"Error: no test specified\" && exit 1",
     "prepare": "is-ci || husky",
     "commitlint": "commitlint --edit"
   },
-  "keywords": [],
+  "keywords": [
+    "cursor",
+    "rules",
+    "lewinnovation"
+  ],
   "author": "",
   "license": "ISC",
   "packageManager": "pnpm@10.28.0",
