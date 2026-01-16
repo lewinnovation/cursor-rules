@@ -10,3 +10,4 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 ### Added
 - Documented implemented Cursor rules in `README.md`.
 - Added initial `CHANGELOG.md` entry (added by @vidurb).
+- Added a Cursor rule to always use the PNPM package manager.
