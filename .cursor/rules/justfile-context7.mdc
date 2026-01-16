@@ -1,0 +1,7 @@
+---
+globs: justfile
+---
+
+# Justfile
+
+Use Context7 with libraryId `just.systems/man/en`

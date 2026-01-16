@@ -1,0 +1,8 @@
+---
+alwaysApply: true
+---
+
+# Updating the changelog
+
+If the repository has a `CHANGELOG.md` file in the root, update the changelog
+when committing new changes.

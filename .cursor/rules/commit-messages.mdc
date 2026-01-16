@@ -1,0 +1,9 @@
+---
+alwaysApply: true
+---
+
+# Commit messages
+
+When committing code, write commit messages according to the Conventional Commits
+specification, refer to the `CONTRIBUTING.md` file if possible, or refer to
+Context7 libraryId `conventionalcommits.org`.
